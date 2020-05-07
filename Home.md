@@ -99,4 +99,5 @@ This project is under GPL-V2.0 for more information check the [license page](htt
 
 # Contact:
 For more information you can contact us on: bouraoui.almoez.la@gmail.com
+
 If there is any bug, please report it and we will fix it as soon as possible.
